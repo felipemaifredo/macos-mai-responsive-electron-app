@@ -1,0 +1,25 @@
+appId: com.mai.responsive
+productName: Mai Responsive
+directories:
+  output: release
+files:
+  - "!**/.vscode/*"
+  - "!src/*"
+  - "!electron.vite.config.{js,ts,mjs,cjs}"
+  - "!{.eslintcache,eslint.config.mjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}"
+  - "!{.env,.env.*,.npmrc,pnpm-lock.yaml}"
+  - "!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}"
+win:
+  icon: assets/win/logo.ico
+  target:
+    - nsis
+mac:
+  icon: assets/mac/logo-512.icns
+  target:
+    - dmg
+  category: public.app-category.developer-tools
+linux:
+  icon: assets/lin/logo.png
+  target:
+    - AppImage
+    - deb
