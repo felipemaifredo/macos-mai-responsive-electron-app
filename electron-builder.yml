@@ -14,7 +14,7 @@ win:
   target:
     - nsis
 mac:
-  icon: assets/mac/logo-512.icns
+  icon: assets/mac/logo-1024.icns
   target:
     - dmg
   category: public.app-category.developer-tools
